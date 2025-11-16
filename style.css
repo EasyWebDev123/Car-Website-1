@@ -1,0 +1,86 @@
+*{
+  margin: 0%;
+  padding: 0%;
+  font-family: sans-serif;
+  box-sizing: border-box;
+}
+.container{
+  width: 100%;
+  height: 100vh;
+  background-image: url(1.jpg);
+  background-color: rgba(0, 0, 0, 0.5);
+  background-blend-mode: multiply;
+  background-position: center;
+  background-size: cover;
+  padding: 0 7%;
+  transition: background-image 1s;
+}
+nav{
+  position: fixed;
+  top: 0%;
+  left: 0%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+h1{
+  font-weight: 600;
+  color: #fff;
+  font-size: 30px;
+  margin-top: 0%;
+  margin-left: 1%;
+  margin-bottom: 2%;
+  color: #0ecee7;
+}
+nav ul{
+  flex: 1;
+  text-align: center;
+}
+ul, .btn{
+  margin-top: 3%;
+}
+nav ul li{
+  display: inline-block;
+  margin: 10px 20px;
+}
+nav ul li a{
+  text-decoration: none;
+  color: #fff;
+}
+nav .btn{
+  text-decoration: none;
+  color: #fff;
+  border: 1px solid #fff;
+  padding: 10px 30px;
+  border-radius: 30px;
+  margin-right: 6%;
+}
+.info{
+  width: 100%;
+  position: fixed;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  color: #fff;
+  bottom: 50px;
+  left: 0%;
+}
+.info div{
+  margin: 0 20px;
+}
+.info div h2{
+  font-size: 45px;
+  font-weight: 500;
+}
+.info .line{
+  flex: 1;
+  height: 3px;
+  background: #fff;
+}
+nav ul li.active{
+  border-bottom: 3px solid #0ecee7;
+  font-weight: bolder;
+  padding-bottom: 2px;
+  cursor: not-allowed;
+  transition: border-bottom 0.1s ease;
+}
